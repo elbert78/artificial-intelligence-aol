@@ -1,0 +1,27 @@
+name: artifical-intelligence-aol
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - geopandas
+  - shapely
+  - pyproj
+  - requests
+  - tqdm
+  - xarray
+  - netcdf4
+  - rioxarray
+  - cdsapi
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - numpy
+  - pyarrow
+  - folium
+  - branca
+  - ipykernel
+  - jupyter
+  - jupyterlab
+  - python-dotenv
